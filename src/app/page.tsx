@@ -14,12 +14,30 @@ export default function HomePage() {
         <TestGrid tests={tests} />
       </main>
       <footer className="border-t border-border py-10">
-        <div className="mx-auto max-w-7xl px-4 text-center text-sm text-muted-foreground sm:px-6">
-          <p>
-            IELTS Listening Hub — an independent practice platform. Not affiliated
-            with or endorsed by the IELTS partners (British Council, IDP, Cambridge).
+        <div className="mx-auto max-w-4xl px-4 text-center text-sm text-muted-foreground sm:px-6">
+
+          <p className="font-semibold text-foreground">
+            © {new Date().getFullYear()} IELTS Listening Hub by Manoj Kumar. All Rights Reserved.
           </p>
-          <p className="mt-1">Built for learners. Practice freely, improve faster.</p>
+
+          <p className="mt-3">
+            Practice IELTS General Training Listening with realistic CBT-style mock tests.
+          </p>
+
+          <p className="mt-2">
+            Version 1.0.0
+          </p>
+
+          <p className="mt-4">
+            IELTS is a registered trademark of its respective owners.
+            This website is independently developed and is not affiliated with,
+            endorsed by, or sponsored by the British Council, IDP Education, or Cambridge.
+          </p>
+
+          <p className="mt-4 font-medium text-foreground">
+            Created by Manoj Kumar
+          </p>
+
         </div>
       </footer>
     </div>
