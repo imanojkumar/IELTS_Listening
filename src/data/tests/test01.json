@@ -1,0 +1,316 @@
+{
+  "id": 1,
+  "slug": "greenfield-community-life",
+  "title": "Test 1 — Community Life",
+  "description": "A full General Training listening test: a hall booking enquiry, a park open-day talk, a student project tutorial, and a lecture on urban beekeeping.",
+  "audio": "/audio/test01.mp3",
+  "durationMinutes": 30,
+  "totalQuestions": 40,
+  "level": "Medium",
+  "sections": [
+    {
+      "section": 1,
+      "title": "Section 1 — Hall Booking Enquiry",
+      "range": [1, 10],
+      "context": "A woman phones the Greenfield Community Centre to book a hall for an event.",
+      "blocks": [
+        {
+          "type": "form_completion",
+          "instructions": "Complete the form below.",
+          "wordLimit": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Greenfield Community Centre — Hall Booking Form",
+          "rows": [
+            { "q": 1, "label": "Customer surname", "prefix": "Mrs" },
+            { "q": 2, "label": "Type of event" },
+            { "q": 3, "label": "Date of event" },
+            { "q": 4, "label": "Number of guests expected" },
+            { "q": 5, "label": "Room preferred", "suffix": "Room" },
+            { "q": 6, "label": "Deposit required", "prefix": "£" }
+          ]
+        },
+        {
+          "type": "table_completion",
+          "instructions": "Complete the table below.",
+          "wordLimit": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Optional Extra Services",
+          "columns": ["Service", "Price", "Notes"],
+          "rows": [
+            [
+              { "text": "Catering" },
+              { "before": "£", "q": 7, "after": "per head" },
+              { "text": "buffet style only" }
+            ],
+            [
+              { "text": "Decorations" },
+              { "text": "free" },
+              { "before": "no", "q": 8, "after": "allowed" }
+            ],
+            [
+              { "text": "Parking" },
+              { "text": "free" },
+              { "before": "space for", "q": 9, "after": "cars" }
+            ],
+            [
+              { "text": "Sound system" },
+              { "text": "£30" },
+              { "before": "reserve", "q": 10, "after": "days before" }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "Section 2 — Riverside Park Open Day",
+      "range": [11, 20],
+      "context": "A park ranger gives a talk about the Riverside Park open day.",
+      "blocks": [
+        {
+          "type": "multiple_choice",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "q": 11,
+              "prompt": "Riverside Park was created on the site of a former",
+              "options": [
+                { "key": "A", "text": "hospital." },
+                { "key": "B", "text": "factory." },
+                { "key": "C", "text": "reservoir." }
+              ]
+            },
+            {
+              "q": 12,
+              "prompt": "The new visitor centre was mainly paid for by",
+              "options": [
+                { "key": "A", "text": "the local council." },
+                { "key": "B", "text": "public donations." },
+                { "key": "C", "text": "ticket sales." }
+              ]
+            },
+            {
+              "q": 13,
+              "prompt": "Dogs are allowed in the park only if they are",
+              "options": [
+                { "key": "A", "text": "kept on a lead." },
+                { "key": "B", "text": "brought before 9 am." },
+                { "key": "C", "text": "under one year old." }
+              ]
+            },
+            {
+              "q": 14,
+              "prompt": "Which TWO activities are new at this year's open day?",
+              "selectCount": 2,
+              "options": [
+                { "key": "A", "text": "guided bird walks" },
+                { "key": "B", "text": "a food market" },
+                { "key": "C", "text": "kayaking lessons" },
+                { "key": "D", "text": "a craft tent" },
+                { "key": "E", "text": "open-air cinema" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "map_labeling",
+          "instructions": "Label the map below. Choose the correct letter, A–H.",
+          "image": "/images/test01/map1.svg",
+          "imageAlt": "Map of Riverside Park showing eight lettered locations",
+          "options": [
+            { "key": "A", "text": "by the boating lake" },
+            { "key": "B", "text": "next to the main gate" },
+            { "key": "C", "text": "behind the bandstand" },
+            { "key": "D", "text": "beside the playground" },
+            { "key": "E", "text": "near the rose garden" },
+            { "key": "F", "text": "by the old oak tree" },
+            { "key": "G", "text": "at the river bend" },
+            { "key": "H", "text": "by the south entrance" }
+          ],
+          "questions": [
+            { "q": 15, "text": "Café" },
+            { "q": 16, "text": "Children's playground" },
+            { "q": 17, "text": "Boat hire" },
+            { "q": 18, "text": "Bird hide" },
+            { "q": 19, "text": "Toilets" },
+            { "q": 20, "text": "Car park" }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "Section 3 — Group Project Tutorial",
+      "range": [21, 30],
+      "context": "A tutor discusses a group research project with five students.",
+      "blocks": [
+        {
+          "type": "matching",
+          "instructions": "Which topic will each student research? Choose the correct letter, A–G.",
+          "prompt": "Students",
+          "options": [
+            { "key": "A", "text": "Transport and air quality" },
+            { "key": "B", "text": "Recycling habits" },
+            { "key": "C", "text": "Green roofs" },
+            { "key": "D", "text": "Noise pollution" },
+            { "key": "E", "text": "Community gardens" },
+            { "key": "F", "text": "Water usage" },
+            { "key": "G", "text": "Renewable energy" }
+          ],
+          "questions": [
+            { "q": 21, "text": "Maria" },
+            { "q": 22, "text": "Tom" },
+            { "q": 23, "text": "Priya" },
+            { "q": 24, "text": "Josh" },
+            { "q": 25, "text": "Lena" }
+          ]
+        },
+        {
+          "type": "multiple_choice",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "q": 26,
+              "prompt": "The tutor thinks the group's main weakness last term was",
+              "options": [
+                { "key": "A", "text": "poor time management." },
+                { "key": "B", "text": "weak referencing." },
+                { "key": "C", "text": "unclear conclusions." }
+              ]
+            },
+            {
+              "q": 27,
+              "prompt": "For the data section, the tutor suggests using",
+              "options": [
+                { "key": "A", "text": "an online survey." },
+                { "key": "B", "text": "face-to-face interviews." },
+                { "key": "C", "text": "published statistics." }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "sentence_completion",
+          "instructions": "Complete the sentences below.",
+          "wordLimit": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "items": [
+            { "q": 28, "before": "The group must submit the final report by", "after": "." },
+            { "q": 29, "before": "Each presentation should last exactly", "after": "minutes." },
+            { "q": 30, "before": "The tutor recommends beginning with the", "after": "chapter." }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "Section 4 — Lecture: Urban Beekeeping",
+      "range": [31, 40],
+      "context": "A lecturer explains the basics of keeping bees in cities.",
+      "blocks": [
+        {
+          "type": "note_completion",
+          "instructions": "Complete the notes below.",
+          "wordLimit": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Urban Beekeeping",
+          "groups": [
+            {
+              "subheading": "Background",
+              "items": [
+                { "text": "Bees are vital for pollinating fruit and vegetables." },
+                { "before": "Worker bees can fly up to", "q": 31, "after": "km to find food." },
+                { "before": "A healthy hive may contain about", "q": 32, "after": "bees in summer." }
+              ]
+            },
+            {
+              "subheading": "Choosing a hive",
+              "items": [
+                { "before": "The", "q": 33, "after": "bee is the best choice for beginners in cities." },
+                { "before": "Hives should face", "q": 34, "after": "to catch the morning sun." }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "diagram_labeling",
+          "instructions": "Label the diagram below. Choose the correct letter, A–F.",
+          "image": "/images/test01/diagram1.svg",
+          "imageAlt": "Cross-section diagram of a beehive with six lettered parts",
+          "options": [
+            { "key": "A", "text": "roof" },
+            { "key": "B", "text": "crown board" },
+            { "key": "C", "text": "super" },
+            { "key": "D", "text": "brood box" },
+            { "key": "E", "text": "floor" },
+            { "key": "F", "text": "entrance" }
+          ],
+          "questions": [
+            { "q": 35, "text": "Top section that keeps out rain" },
+            { "q": 36, "text": "Where the queen lays eggs" },
+            { "q": 37, "text": "Gap where bees come and go" }
+          ]
+        },
+        {
+          "type": "summary_completion",
+          "instructions": "Complete the summary using the list of words, A–F.",
+          "title": "Why urban beekeeping matters",
+          "wordBank": [
+            { "key": "A", "text": "pollination" },
+            { "key": "B", "text": "climate" },
+            { "key": "C", "text": "decline" },
+            { "key": "D", "text": "pesticides" },
+            { "key": "E", "text": "habitats" },
+            { "key": "F", "text": "population" }
+          ],
+          "segments": [
+            { "text": "Keeping bees in cities can support the" },
+            { "q": 38, "after": "of plants in parks and gardens." },
+            { "text": "Around the world, however, bee numbers are in serious" },
+            { "q": 39, "after": "." },
+            { "text": "One major cause of this is the use of" },
+            { "q": 40, "after": "on farms." }
+          ]
+        }
+      ]
+    }
+  ],
+  "answerKey": {
+    "1": ["Wickham"],
+    "2": ["retirement", "retirement party"],
+    "3": ["16 May", "May 16", "16th May"],
+    "4": ["60"],
+    "5": ["Riverside"],
+    "6": ["75"],
+    "7": ["18"],
+    "8": ["candles"],
+    "9": ["40"],
+    "10": ["10", "ten"],
+    "11": ["B"],
+    "12": ["A"],
+    "13": ["A"],
+    "14": ["C,E"],
+    "15": ["B"],
+    "16": ["D"],
+    "17": ["A"],
+    "18": ["G"],
+    "19": ["E"],
+    "20": ["H"],
+    "21": ["C"],
+    "22": ["A"],
+    "23": ["F"],
+    "24": ["B"],
+    "25": ["E"],
+    "26": ["A"],
+    "27": ["C"],
+    "28": ["Friday"],
+    "29": ["15", "fifteen"],
+    "30": ["introduction", "introductory"],
+    "31": ["5", "five"],
+    "32": ["50000", "fifty thousand"],
+    "33": ["honey"],
+    "34": ["east"],
+    "35": ["A"],
+    "36": ["D"],
+    "37": ["F"],
+    "38": ["A"],
+    "39": ["C"],
+    "40": ["D"]
+  }
+}

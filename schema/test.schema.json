@@ -1,0 +1,332 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://ielts-listening-hub/schema/test.schema.json",
+  "title": "IELTS Listening Test",
+  "description": "Schema for a single 40-question / 4-section IELTS General Training listening test. Drop a file matching this schema into src/data/tests/ to publish it — no code changes needed.",
+  "type": "object",
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "audio",
+    "durationMinutes",
+    "totalQuestions",
+    "sections",
+    "answerKey"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "integer",
+      "description": "Unique numeric id; also used in the URL /test/{id}.",
+      "minimum": 1
+    },
+    "slug": {
+      "type": "string",
+      "description": "Human-readable identifier (currently informational).",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "audio": {
+      "type": "string",
+      "description": "Path under /public, e.g. /audio/test01.mp3.",
+      "pattern": "^/"
+    },
+    "durationMinutes": { "type": "integer", "minimum": 1 },
+    "totalQuestions": {
+      "type": "integer",
+      "description": "Usually 40. Must equal the number of entries in answerKey.",
+      "minimum": 1
+    },
+    "level": { "type": "string", "enum": ["Easy", "Medium", "Hard"] },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/section" }
+    },
+    "answerKey": {
+      "type": "object",
+      "description": "Map of question number (as a string) to an array of acceptable answers. Any match (case/punctuation-insensitive) scores. For lettered question types store the letter(s); for multiple_choice 'choose N' store the sorted, comma-joined letters e.g. \"C,E\".",
+      "patternProperties": {
+        "^[0-9]+$": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "definitions": {
+    "optionItem": {
+      "type": "object",
+      "required": ["key", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "key": { "type": "string", "description": "A, B, C ..." },
+        "text": { "type": "string" }
+      }
+    },
+    "section": {
+      "type": "object",
+      "required": ["section", "title", "range", "blocks"],
+      "additionalProperties": false,
+      "properties": {
+        "section": { "type": "integer", "minimum": 1 },
+        "title": { "type": "string" },
+        "context": { "type": "string" },
+        "range": {
+          "type": "array",
+          "description": "Inclusive [from, to] global question range, e.g. [1, 10].",
+          "items": { "type": "integer" },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "blocks": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/block" }
+        }
+      }
+    },
+    "blockBase": {
+      "properties": {
+        "instructions": { "type": "string" },
+        "wordLimit": { "type": "string" }
+      }
+    },
+    "block": {
+      "oneOf": [
+        { "$ref": "#/definitions/formCompletion" },
+        { "$ref": "#/definitions/noteCompletion" },
+        { "$ref": "#/definitions/tableCompletion" },
+        { "$ref": "#/definitions/summaryCompletion" },
+        { "$ref": "#/definitions/sentenceCompletion" },
+        { "$ref": "#/definitions/multipleChoice" },
+        { "$ref": "#/definitions/matching" },
+        { "$ref": "#/definitions/labeling" }
+      ]
+    },
+    "formCompletion": {
+      "type": "object",
+      "required": ["type", "rows"],
+      "properties": {
+        "type": { "const": "form_completion" },
+        "instructions": { "type": "string" },
+        "wordLimit": { "type": "string" },
+        "heading": { "type": "string" },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["q", "label"],
+            "additionalProperties": false,
+            "properties": {
+              "q": { "type": "integer" },
+              "label": { "type": "string" },
+              "prefix": { "type": "string" },
+              "suffix": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "noteItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "q": { "type": "integer" },
+        "before": { "type": "string" },
+        "after": { "type": "string" },
+        "text": { "type": "string" }
+      }
+    },
+    "noteCompletion": {
+      "type": "object",
+      "required": ["type", "groups"],
+      "properties": {
+        "type": { "const": "note_completion" },
+        "instructions": { "type": "string" },
+        "wordLimit": { "type": "string" },
+        "heading": { "type": "string" },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["items"],
+            "additionalProperties": false,
+            "properties": {
+              "subheading": { "type": "string" },
+              "items": {
+                "type": "array",
+                "items": { "$ref": "#/definitions/noteItem" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tableCell": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string" },
+        "q": { "type": "integer" },
+        "before": { "type": "string" },
+        "after": { "type": "string" }
+      }
+    },
+    "tableCompletion": {
+      "type": "object",
+      "required": ["type", "columns", "rows"],
+      "properties": {
+        "type": { "const": "table_completion" },
+        "instructions": { "type": "string" },
+        "wordLimit": { "type": "string" },
+        "heading": { "type": "string" },
+        "columns": { "type": "array", "items": { "type": "string" } },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": { "$ref": "#/definitions/tableCell" }
+          }
+        }
+      }
+    },
+    "summaryCompletion": {
+      "type": "object",
+      "required": ["type", "segments"],
+      "properties": {
+        "type": { "const": "summary_completion" },
+        "instructions": { "type": "string" },
+        "wordLimit": { "type": "string" },
+        "title": { "type": "string" },
+        "wordBank": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/optionItem" }
+        },
+        "segments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "text": { "type": "string" },
+              "q": { "type": "integer" },
+              "before": { "type": "string" },
+              "after": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "sentenceCompletion": {
+      "type": "object",
+      "required": ["type", "items"],
+      "properties": {
+        "type": { "const": "sentence_completion" },
+        "instructions": { "type": "string" },
+        "wordLimit": { "type": "string" },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["q", "before"],
+            "additionalProperties": false,
+            "properties": {
+              "q": { "type": "integer" },
+              "before": { "type": "string" },
+              "after": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "multipleChoice": {
+      "type": "object",
+      "required": ["type", "questions"],
+      "properties": {
+        "type": { "const": "multiple_choice" },
+        "instructions": { "type": "string" },
+        "wordLimit": { "type": "string" },
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["q", "prompt", "options"],
+            "additionalProperties": false,
+            "properties": {
+              "q": { "type": "integer" },
+              "prompt": { "type": "string" },
+              "selectCount": {
+                "type": "integer",
+                "description": "Number of options to choose; defaults to 1. When >1 the answer key value is the sorted, comma-joined keys e.g. \"C,E\".",
+                "minimum": 1
+              },
+              "options": {
+                "type": "array",
+                "items": { "$ref": "#/definitions/optionItem" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "matching": {
+      "type": "object",
+      "required": ["type", "options", "questions"],
+      "properties": {
+        "type": { "const": "matching" },
+        "instructions": { "type": "string" },
+        "wordLimit": { "type": "string" },
+        "prompt": { "type": "string" },
+        "options": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/optionItem" }
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["q", "text"],
+            "additionalProperties": false,
+            "properties": {
+              "q": { "type": "integer" },
+              "text": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "labeling": {
+      "type": "object",
+      "required": ["type", "image", "questions"],
+      "description": "map_labeling or diagram_labeling. With an options bank answers are letters; without one they are typed words.",
+      "properties": {
+        "type": { "enum": ["map_labeling", "diagram_labeling"] },
+        "instructions": { "type": "string" },
+        "wordLimit": { "type": "string" },
+        "image": { "type": "string", "pattern": "^/" },
+        "imageAlt": { "type": "string" },
+        "options": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/optionItem" }
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["q", "text"],
+            "additionalProperties": false,
+            "properties": {
+              "q": { "type": "integer" },
+              "text": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

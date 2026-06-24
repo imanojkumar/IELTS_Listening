@@ -1,0 +1,68 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+  <defs>
+    <style>
+      .pin { fill: #1E3A8A; }
+      .pinAlt { fill: #F43F5E; }
+      .pinText { fill: #ffffff; font-weight: 800; font-size: 20px; }
+      .lbl { fill: #0F172A; font-size: 15px; font-weight: 600; }
+      .small { fill: #475569; font-size: 13px; }
+    </style>
+  </defs>
+
+  <rect width="800" height="600" fill="#F0FDF4"/>
+  <rect width="800" height="600" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- river -->
+  <path d="M0,90 C160,140 220,40 360,110 C520,190 560,70 800,140 L800,200 C560,150 520,260 360,180 C220,110 160,210 0,160 Z" fill="#BFDBFE"/>
+  <text x="60" y="60" class="small">River</text>
+
+  <!-- boating lake -->
+  <ellipse cx="180" cy="430" rx="120" ry="80" fill="#93C5FD"/>
+  <text x="135" y="435" class="small">Boating Lake</text>
+
+  <!-- paths -->
+  <path d="M400,600 L400,300 L660,300" fill="none" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round"/>
+  <path d="M400,300 L400,210" fill="none" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round"/>
+  <path d="M400,360 L120,360" fill="none" stroke="#E2E8F0" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- rose garden -->
+  <rect x="560" y="380" width="170" height="120" rx="10" fill="#FCE7F3"/>
+  <text x="575" y="445" class="small">Rose Garden</text>
+
+  <!-- bandstand -->
+  <circle cx="560" cy="300" r="26" fill="#FDE68A"/>
+  <text x="535" y="262" class="small">Bandstand</text>
+
+  <!-- old oak -->
+  <circle cx="250" cy="250" r="22" fill="#86EFAC"/>
+  <text x="210" y="225" class="small">Old Oak</text>
+
+  <!-- main gate / entrances -->
+  <rect x="372" y="582" width="56" height="14" fill="#1E3A8A"/>
+  <text x="318" y="575" class="small">Main Gate</text>
+  <rect x="2" y="300" width="14" height="56" fill="#64748B"/>
+  <text x="22" y="333" class="small">South Entrance</text>
+
+  <!-- ===== Lettered location pins ===== -->
+  <!-- A by the boating lake -->
+  <g><circle cx="300" cy="430" r="20" class="pin"/><text x="300" y="437" text-anchor="middle" class="pinText">A</text></g>
+  <!-- B next to the main gate -->
+  <g><circle cx="450" cy="540" r="20" class="pin"/><text x="450" y="547" text-anchor="middle" class="pinText">B</text></g>
+  <!-- C behind the bandstand -->
+  <g><circle cx="560" cy="245" r="20" class="pin"/><text x="560" y="252" text-anchor="middle" class="pinText">C</text></g>
+  <!-- D beside the playground -->
+  <g><circle cx="120" cy="360" r="20" class="pinAlt"/><text x="120" y="367" text-anchor="middle" class="pinText">D</text></g>
+  <!-- E near the rose garden -->
+  <g><circle cx="645" cy="440" r="20" class="pin"/><text x="645" y="447" text-anchor="middle" class="pinText">E</text></g>
+  <!-- F by the old oak tree -->
+  <g><circle cx="250" cy="200" r="20" class="pin"/><text x="250" y="207" text-anchor="middle" class="pinText">F</text></g>
+  <!-- G at the river bend -->
+  <g><circle cx="360" cy="150" r="20" class="pin"/><text x="360" y="157" text-anchor="middle" class="pinText">G</text></g>
+  <!-- H by the south entrance -->
+  <g><circle cx="70" cy="328" r="20" class="pinAlt"/><text x="70" y="335" text-anchor="middle" class="pinText">H</text></g>
+
+  <!-- playground marker -->
+  <text x="92" y="402" class="small">Playground</text>
+
+  <text x="610" y="40" class="lbl">Riverside Park</text>
+</svg>

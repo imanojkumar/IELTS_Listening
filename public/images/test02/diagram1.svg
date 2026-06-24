@@ -1,0 +1,55 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+  <defs>
+    <style>
+      .pin { fill: #1E3A8A; }
+      .pinText { fill: #fff; font-weight: 800; font-size: 20px; }
+      .lead { stroke: #94A3B8; stroke-width: 2; }
+      .ttl { fill: #0F172A; font-size: 16px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="800" height="600" fill="#ECFEFF"/>
+  <rect width="800" height="600" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="330" y="40" class="ttl">A single coral polyp</text>
+
+  <!-- base plate / skeleton cup -->
+  <path d="M300,470 L300,330 Q300,300 340,300 L460,300 Q500,300 500,330 L500,470 Z" fill="#FECDD3" stroke="#9F1239" stroke-width="2"/>
+  <rect x="290" y="470" width="220" height="24" fill="#E5E7EB" stroke="#6B7280" stroke-width="2"/>
+
+  <!-- algae layer (inner lining) -->
+  <path d="M320,330 L320,460 L480,460 L480,330 Z" fill="#A7F3D0" opacity="0.6"/>
+
+  <!-- body column -->
+  <rect x="350" y="180" width="100" height="130" rx="14" fill="#FB7185"/>
+  <!-- mouth -->
+  <ellipse cx="400" cy="185" rx="26" ry="12" fill="#7F1D1D"/>
+  <!-- stomach (inside) -->
+  <ellipse cx="400" cy="250" rx="22" ry="40" fill="#9F1239" opacity="0.5"/>
+  <!-- tentacles -->
+  <g stroke="#FB7185" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M360,180 C340,140 330,120 320,95"/>
+    <path d="M380,176 C372,135 368,115 360,88"/>
+    <path d="M400,174 L400,84"/>
+    <path d="M420,176 C428,135 432,115 440,88"/>
+    <path d="M440,180 C460,140 470,120 480,95"/>
+  </g>
+
+  <!-- leaders + pins -->
+  <!-- A tentacles -->
+  <line x1="400" y1="95" x2="600" y2="110" class="lead"/>
+  <circle cx="630" cy="112" r="20" class="pin"/><text x="630" y="119" text-anchor="middle" class="pinText">A</text>
+  <!-- B mouth -->
+  <line x1="426" y1="185" x2="600" y2="185" class="lead"/>
+  <circle cx="630" cy="185" r="20" class="pin"/><text x="630" y="192" text-anchor="middle" class="pinText">B</text>
+  <!-- C stomach -->
+  <line x1="422" y1="250" x2="600" y2="260" class="lead"/>
+  <circle cx="630" cy="262" r="20" class="pin"/><text x="630" y="269" text-anchor="middle" class="pinText">C</text>
+  <!-- D skeleton cup -->
+  <line x1="300" y1="400" x2="170" y2="400" class="lead"/>
+  <circle cx="140" cy="400" r="20" class="pin"/><text x="140" y="407" text-anchor="middle" class="pinText">D</text>
+  <!-- E algae layer -->
+  <line x1="320" y1="360" x2="180" y2="330" class="lead"/>
+  <circle cx="150" cy="328" r="20" class="pin"/><text x="150" y="335" text-anchor="middle" class="pinText">E</text>
+  <!-- F base plate -->
+  <line x1="400" y1="494" x2="560" y2="500" class="lead"/>
+  <circle cx="590" cy="502" r="20" class="pin"/><text x="590" y="509" text-anchor="middle" class="pinText">F</text>
+</svg>

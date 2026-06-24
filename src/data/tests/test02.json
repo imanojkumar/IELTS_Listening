@@ -1,0 +1,677 @@
+{
+  "id": 2,
+  "slug": "city-services-and-science",
+  "title": "Test 2 — City Services & Science",
+  "description": "A library membership call, a museum tour talk, a tutorial on a marketing study, and a lecture on coral reefs.",
+  "audio": "/audio/test02.mp3",
+  "durationMinutes": 30,
+  "totalQuestions": 40,
+  "level": "Easy",
+  "sections": [
+    {
+      "section": 1,
+      "title": "Section 1 — Library Membership",
+      "range": [
+        1,
+        10
+      ],
+      "context": "A man calls the city library to join as a new member.",
+      "blocks": [
+        {
+          "type": "form_completion",
+          "instructions": "Complete the form below.",
+          "wordLimit": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "City Library — New Member Form",
+          "rows": [
+            {
+              "q": 1,
+              "label": "Full name",
+              "prefix": "Mr Daniel"
+            },
+            {
+              "q": 2,
+              "label": "Street address",
+              "suffix": "Road"
+            },
+            {
+              "q": 3,
+              "label": "Postcode"
+            },
+            {
+              "q": 4,
+              "label": "Date of birth"
+            },
+            {
+              "q": 5,
+              "label": "Membership type",
+              "suffix": "membership"
+            },
+            {
+              "q": 6,
+              "label": "Annual fee",
+              "prefix": "£"
+            }
+          ]
+        },
+        {
+          "type": "sentence_completion",
+          "instructions": "Complete the sentences below.",
+          "wordLimit": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "items": [
+            {
+              "q": 7,
+              "before": "Members can borrow up to",
+              "after": "books at a time."
+            },
+            {
+              "q": 8,
+              "before": "The loan period for each book is",
+              "after": "weeks."
+            },
+            {
+              "q": 9,
+              "before": "The library is closed every",
+              "after": "."
+            },
+            {
+              "q": 10,
+              "before": "To reserve a book, members pay a fee of",
+              "after": "pence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "Section 2 — Museum Tour",
+      "range": [
+        11,
+        20
+      ],
+      "context": "A guide introduces visitors to the city museum.",
+      "blocks": [
+        {
+          "type": "multiple_choice",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "q": 11,
+              "prompt": "The museum building was originally a",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "courthouse."
+                },
+                {
+                  "key": "B",
+                  "text": "school."
+                },
+                {
+                  "key": "C",
+                  "text": "bank."
+                }
+              ]
+            },
+            {
+              "q": 12,
+              "prompt": "Photography is allowed",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "everywhere."
+                },
+                {
+                  "key": "B",
+                  "text": "without flash only."
+                },
+                {
+                  "key": "C",
+                  "text": "in the garden only."
+                }
+              ]
+            },
+            {
+              "q": 13,
+              "prompt": "The most popular exhibit is about",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "local railways."
+                },
+                {
+                  "key": "B",
+                  "text": "ancient pottery."
+                },
+                {
+                  "key": "C",
+                  "text": "the old harbour."
+                }
+              ]
+            },
+            {
+              "q": 14,
+              "prompt": "Which TWO facilities are on the ground floor?",
+              "selectCount": 2,
+              "options": [
+                {
+                  "key": "A",
+                  "text": "gift shop"
+                },
+                {
+                  "key": "B",
+                  "text": "café"
+                },
+                {
+                  "key": "C",
+                  "text": "cloakroom"
+                },
+                {
+                  "key": "D",
+                  "text": "library"
+                },
+                {
+                  "key": "E",
+                  "text": "cinema"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "map_labeling",
+          "instructions": "Label the museum plan below. Choose the correct letter, A–H.",
+          "image": "/images/test02/map1.svg",
+          "imageAlt": "Plan of the museum with eight lettered rooms",
+          "options": [
+            {
+              "key": "A",
+              "text": "left of the entrance"
+            },
+            {
+              "key": "B",
+              "text": "right of the entrance"
+            },
+            {
+              "key": "C",
+              "text": "end of the main corridor"
+            },
+            {
+              "key": "D",
+              "text": "next to the stairs"
+            },
+            {
+              "key": "E",
+              "text": "beside the courtyard"
+            },
+            {
+              "key": "F",
+              "text": "upstairs, front"
+            },
+            {
+              "key": "G",
+              "text": "upstairs, rear"
+            },
+            {
+              "key": "H",
+              "text": "by the fire exit"
+            }
+          ],
+          "questions": [
+            {
+              "q": 15,
+              "text": "Ticket desk"
+            },
+            {
+              "q": 16,
+              "text": "Pottery gallery"
+            },
+            {
+              "q": 17,
+              "text": "Harbour exhibit"
+            },
+            {
+              "q": 18,
+              "text": "Café"
+            },
+            {
+              "q": 19,
+              "text": "Gift shop"
+            },
+            {
+              "q": 20,
+              "text": "Toilets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "Section 3 — Marketing Study Tutorial",
+      "range": [
+        21,
+        30
+      ],
+      "context": "Two students discuss a marketing case study with their tutor.",
+      "blocks": [
+        {
+          "type": "matching",
+          "instructions": "What does each person say about each brand? Choose the correct letter, A–F.",
+          "prompt": "Brands",
+          "options": [
+            {
+              "key": "A",
+              "text": "strong online presence"
+            },
+            {
+              "key": "B",
+              "text": "loyal older customers"
+            },
+            {
+              "key": "C",
+              "text": "poor packaging"
+            },
+            {
+              "key": "D",
+              "text": "good value for money"
+            },
+            {
+              "key": "E",
+              "text": "limited product range"
+            },
+            {
+              "key": "F",
+              "text": "weak advertising"
+            }
+          ],
+          "questions": [
+            {
+              "q": 21,
+              "text": "Brand W"
+            },
+            {
+              "q": 22,
+              "text": "Brand X"
+            },
+            {
+              "q": 23,
+              "text": "Brand Y"
+            },
+            {
+              "q": 24,
+              "text": "Brand Z"
+            },
+            {
+              "q": 25,
+              "text": "Brand Q"
+            }
+          ]
+        },
+        {
+          "type": "table_completion",
+          "instructions": "Complete the table below.",
+          "wordLimit": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Project plan",
+          "columns": [
+            "Stage",
+            "Owner",
+            "Deadline"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Survey design"
+              },
+              {
+                "text": "Anna"
+              },
+              {
+                "q": 26
+              }
+            ],
+            [
+              {
+                "text": "Data collection"
+              },
+              {
+                "q": 27
+              },
+              {
+                "text": "week 4"
+              }
+            ],
+            [
+              {
+                "text": "Analysis"
+              },
+              {
+                "text": "both"
+              },
+              {
+                "before": "by",
+                "q": 28
+              }
+            ],
+            [
+              {
+                "text": "Final report"
+              },
+              {
+                "text": "Anna"
+              },
+              {
+                "q": 29
+              }
+            ]
+          ]
+        },
+        {
+          "type": "multiple_choice",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "q": 30,
+              "prompt": "The tutor advises the students to focus their study on",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "price."
+                },
+                {
+                  "key": "B",
+                  "text": "brand image."
+                },
+                {
+                  "key": "C",
+                  "text": "customer service."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "Section 4 — Lecture: Coral Reefs",
+      "range": [
+        31,
+        40
+      ],
+      "context": "A lecturer describes how coral reefs grow and why they matter.",
+      "blocks": [
+        {
+          "type": "note_completion",
+          "instructions": "Complete the notes below.",
+          "wordLimit": "Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Coral Reefs",
+          "groups": [
+            {
+              "subheading": "Basics",
+              "items": [
+                {
+                  "text": "Coral reefs cover less than 1% of the ocean floor."
+                },
+                {
+                  "before": "They support around",
+                  "q": 31,
+                  "after": "% of all marine species."
+                },
+                {
+                  "before": "Most reefs grow in",
+                  "q": 32,
+                  "after": "water that is clear and warm."
+                }
+              ]
+            },
+            {
+              "subheading": "Threats",
+              "items": [
+                {
+                  "before": "Rising sea",
+                  "q": 33,
+                  "after": "causes coral bleaching."
+                },
+                {
+                  "before": "Reefs are also harmed by ocean",
+                  "q": 34,
+                  "after": "from carbon dioxide."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "diagram_labeling",
+          "instructions": "Label the diagram below. Choose the correct letter, A–F.",
+          "image": "/images/test02/diagram1.svg",
+          "imageAlt": "Diagram of a coral polyp with six lettered parts",
+          "options": [
+            {
+              "key": "A",
+              "text": "tentacles"
+            },
+            {
+              "key": "B",
+              "text": "mouth"
+            },
+            {
+              "key": "C",
+              "text": "stomach"
+            },
+            {
+              "key": "D",
+              "text": "skeleton"
+            },
+            {
+              "key": "E",
+              "text": "algae layer"
+            },
+            {
+              "key": "F",
+              "text": "base plate"
+            }
+          ],
+          "questions": [
+            {
+              "q": 35,
+              "text": "Used to catch tiny food"
+            },
+            {
+              "q": 36,
+              "text": "Hard outer cup that protects the polyp"
+            },
+            {
+              "q": 37,
+              "text": "Provides food through photosynthesis"
+            }
+          ]
+        },
+        {
+          "type": "summary_completion",
+          "instructions": "Complete the summary using the list of words, A–F.",
+          "title": "Protecting reefs",
+          "wordBank": [
+            {
+              "key": "A",
+              "text": "tourism"
+            },
+            {
+              "key": "B",
+              "text": "restore"
+            },
+            {
+              "key": "C",
+              "text": "nurseries"
+            },
+            {
+              "key": "D",
+              "text": "pollution"
+            },
+            {
+              "key": "E",
+              "text": "fishing"
+            },
+            {
+              "key": "F",
+              "text": "warming"
+            }
+          ],
+          "segments": [
+            {
+              "text": "Scientists are trying to"
+            },
+            {
+              "q": 38,
+              "after": "damaged reefs by growing new coral in underwater"
+            },
+            {
+              "q": 39,
+              "after": "."
+            },
+            {
+              "text": "Local communities can help by reducing"
+            },
+            {
+              "q": 40,
+              "after": "that runs into the sea."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answerKey": {
+    "1": [
+      "Brown"
+    ],
+    "2": [
+      "Maple"
+    ],
+    "3": [
+      "GL5 2QT",
+      "GL52QT"
+    ],
+    "4": [
+      "12 June",
+      "June 12"
+    ],
+    "5": [
+      "standard"
+    ],
+    "6": [
+      "20"
+    ],
+    "7": [
+      "8",
+      "eight"
+    ],
+    "8": [
+      "3",
+      "three"
+    ],
+    "9": [
+      "Monday"
+    ],
+    "10": [
+      "50",
+      "fifty"
+    ],
+    "11": [
+      "C"
+    ],
+    "12": [
+      "B"
+    ],
+    "13": [
+      "C"
+    ],
+    "14": [
+      "A,B"
+    ],
+    "15": [
+      "B"
+    ],
+    "16": [
+      "C"
+    ],
+    "17": [
+      "E"
+    ],
+    "18": [
+      "D"
+    ],
+    "19": [
+      "A"
+    ],
+    "20": [
+      "H"
+    ],
+    "21": [
+      "D"
+    ],
+    "22": [
+      "A"
+    ],
+    "23": [
+      "C"
+    ],
+    "24": [
+      "B"
+    ],
+    "25": [
+      "E"
+    ],
+    "26": [
+      "week 2",
+      "week two"
+    ],
+    "27": [
+      "Ben"
+    ],
+    "28": [
+      "week 6",
+      "week six"
+    ],
+    "29": [
+      "week 8",
+      "week eight"
+    ],
+    "30": [
+      "B"
+    ],
+    "31": [
+      "25",
+      "twenty-five"
+    ],
+    "32": [
+      "shallow"
+    ],
+    "33": [
+      "temperatures",
+      "temperature"
+    ],
+    "34": [
+      "acidification"
+    ],
+    "35": [
+      "A"
+    ],
+    "36": [
+      "D"
+    ],
+    "37": [
+      "E"
+    ],
+    "38": [
+      "B"
+    ],
+    "39": [
+      "C"
+    ],
+    "40": [
+      "D"
+    ]
+  }
+}
